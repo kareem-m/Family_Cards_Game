@@ -1,0 +1,43 @@
+h1:nth-of-type(1), h1:nth-of-type(2) {
+    text-align: center;
+    font-size: 45px;
+}
+
+h1:nth-of-type(1) {
+    font-family: var(--ar);
+    color: var(--red);
+    text-shadow: 3px 5px 2px rgba(0, 0, 0, 0.318);
+}
+
+h1:nth-of-type(2) {
+    color: var(--red);
+}
+
+img.start {
+    display: block;
+    margin: 20px auto;
+    width: 300px;
+}
+
+a img {
+    display: block;
+    margin: 20px auto;
+    width: 200px;
+}
+
+.memoriesButtons {
+    text-align: center;
+    margin-top: 30px;
+    button {
+        font-size: 20px;
+        margin: 10px;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 15px;
+        background-color: var(--red);
+        font-family: var(--en);
+        color: white;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+}

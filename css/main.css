@@ -1,0 +1,125 @@
+:root {
+    --red: #A01E1E;
+    --background: #ECDBBF;
+    --en: "Pacifico", cursive;
+    --ar: "Lemonada", cursive;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--en);
+    background-color: var(--background);
+}
+
+
+nav {
+    height: 50px;
+    padding: 0 60px;
+    display: flex;
+    align-items: center;
+
+    .score {
+        font-size: 20px;
+    }
+
+    .menuButton {
+        position: fixed;
+        top: 20px;
+        right: 60px;
+        width: 30px;
+        height: 22px;
+        cursor: pointer;
+        z-index: 4;
+
+        .bar {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background-color: #000;
+            border-radius: 2px;
+            transition: 0.3s ease;
+        }
+        
+        .bar:nth-child(2) {
+            top: 9px;
+            transition: 0.1s ease;
+        }
+
+        .bar:nth-child(3) {
+            top: 18px;
+        }
+
+        &.active {
+            .bar:nth-child(1) {
+                top: 9px;
+                transform: rotate(45deg);
+            }
+
+            .bar:nth-child(2) {
+                opacity: 0;
+            }
+
+            .bar:nth-child(3) {
+                top: 9px;
+                transform: rotate(-45deg);
+            }
+        }
+    }
+
+    .menuBox {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 170px;
+        height: 100vh;
+        background-color: #ffffffe6;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 70px;
+        transition: 0.3s;
+        transform: translateX(100%);
+        z-index: 2;
+
+        &.active {
+            transform: translateX(0);
+        }
+
+        a {
+            text-decoration: none;
+            background-color: var(--red);
+            color: #fff;
+            padding: 15px;
+            border-radius: 30px;
+            margin: 20px 0;
+            transition: 0.4s;
+
+            &:hover {
+                transform: translateY(-5px);
+                background-color: #881717;
+            }
+        }
+    }
+}
+
+h1 {
+    text-align: center;
+    font-size: 45px;
+    font-family: var(--ar);
+    color: var(--red);
+    text-shadow: 3px 5px 2px rgba(0, 0, 0, 0.318);
+}
+
+@media (max-width: 600px) {
+    h1 {
+        margin-top: 40px;
+        font-size: 38px;
+    }
+}
